@@ -1,0 +1,23 @@
+# Tema con los colores de la Universidad Galileo (dorado, negro y blanco).
+# Al definir [theme.light] y [theme.dark], la app sigue el modo claro/oscuro del sistema
+# (y el usuario puede cambiarlo desde el menú de Streamlit).
+
+[theme.light]
+primaryColor = "#8C6D35"              # dorado oscuro (contraste suficiente sobre blanco)
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F1E8"  # crema
+textColor = "#1A1A1A"
+borderColor = "#E3DACA"
+linkColor = "#8C6D35"
+chartCategoricalColors = ["#B6985A", "#1A1A1A", "#8C6D35", "#7A7468", "#D9C59A", "#4A4A4A", "#5E4A26", "#B8B2A6", "#E8DCC0", "#2E2E2E"]
+chartSequentialColors = ["#F5EEDD", "#EADDBF", "#DECBA1", "#D1B984", "#C3A769", "#B6985A", "#9F834A", "#87703D", "#6E5B31", "#554626"]
+
+[theme.dark]
+primaryColor = "#C9AE72"              # dorado claro (contraste suficiente sobre negro)
+backgroundColor = "#141414"
+secondaryBackgroundColor = "#26231E"
+textColor = "#F2EEE6"
+borderColor = "#3A352C"
+linkColor = "#C9AE72"
+chartCategoricalColors = ["#C9AE72", "#F2EEE6", "#8C6D35", "#A8A294", "#E3D2A8", "#6E6A60", "#B6985A", "#D6D1C6", "#5E4A26", "#FFFFFF"]
+chartSequentialColors = ["#3A3020", "#4D3F27", "#61502F", "#766237", "#8C7442", "#A3874E", "#B6985A", "#C9AE72", "#DCC796", "#EEDFBE"]
